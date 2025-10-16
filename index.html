@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeSmart - Dari Nol Jadi Pro!</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f7faff;
+      color: #333;
+    }
+
+    header {
+      background-color: #2196f3;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background-color: #1976d2;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #bbdefb;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    #about {
+      background-color: #e3f2fd;
+    }
+
+    #services {
+      background-color: #ffffff;
+    }
+
+    #contact {
+      background-color: #e3f2fd;
+    }
+
+    h2 {
+      color: #1976d2;
+      margin-bottom: 20px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card img {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #1976d2;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #1565c0;
+    }
+
+    footer {
+      background-color: #1976d2;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+
+    img.illustration {
+      width: 280px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <h1>CodeSmart</h1>
+    <p>Dari Nol Jadi Pro: CodeSmart Teman Belajarmu!</p>
+    <img class="illustration" src="https://cdn-icons-png.flaticon.com/512/906/906175.png" alt="Belajar Coding">
+  </header>
+
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#about">Tentang Kami</a>
+    <a href="#services">Layanan</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+
+  <section id="about">
+    <h2>Tentang Kami</h2>
+    <p>CodeSmart adalah jasa pelatihan coding untuk pelajar dan pemula yang ingin belajar dunia teknologi dengan cara yang menyenangkan dan mudah dipahami. Kami membantu generasi muda memahami dasar-dasar pemrograman agar siap menghadapi era digital.</p>
+  </section>
+
+  <section id="services">
+    <h2>Layanan Kami</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919852.png" alt="Python">
+        <h3>Belajar Dasar Python</h3>
+        <p>Kursus dasar bahasa Python untuk pemula yang ingin memahami logika pemrograman.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919827.png" alt="Web">
+        <h3>Pembuatan Website</h3>
+        <p>Belajar membuat website interaktif menggunakan HTML, CSS, dan JavaScript.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="IoT">
+        <h3>IoT untuk Pemula</h3>
+        <p>Pelatihan dasar Internet of Things (IoT) dengan mikrokontroler seperti ESP32.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Hubungi Kami</h2>
+    <p>Ingin bergabung atau bertanya lebih lanjut? Kirim pesan melalui formulir di bawah ini.</p>
+    <form>
+      <input type="text" placeholder="Nama Anda" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="4" placeholder="Pesan Anda..." required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 CodeSmart | Semua Hak Dilindungi
+  </footer>
+
+</body>
+    </html>
